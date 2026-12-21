@@ -1,0 +1,10 @@
+{
+  "name": "I Need a Landing Page",
+  "appId": "a_2q034f0p3y0b056o",
+  "slug": "i-need-a-landing-page",
+  "api": "https://apps.jointeluguai.com/i-need-a-landing-page/",
+  "manage": "https://appz.jointeluguai.com/apps/a_2q034f0p3y0b056o",
+  "styles": [
+    "src/index.css"
+  ]
+}

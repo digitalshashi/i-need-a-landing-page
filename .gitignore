@@ -1,0 +1,15 @@
+# Dependencies and builds
+node_modules/
+dist/
+
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+.dev.vars
+*.pem
+*.key
+
+# System files
+.DS_Store
+Thumbs.db
